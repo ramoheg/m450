@@ -1,3 +1,15 @@
-*.class
+# IntelliJ
+.idea/
+*.iml
+out/
+
+# Maven
 target/
-.vscode/
+
+# Java
+*.class
+*.log
+
+# Betriebssystem
+.DS_Store
+Thumbs.db
