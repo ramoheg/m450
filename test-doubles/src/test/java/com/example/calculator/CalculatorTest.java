@@ -1,4 +1,4 @@
-package com.example;
+package com.example.calculator;
 
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
@@ -43,8 +43,8 @@ public class CalculatorTest {
 
         assertEquals(6, result);
         // check spy calls
-        verify(calculateMock).subtract(10, 4);
-        verify(calculateMock, never()).add(anyInt(), anyInt());
+        verify(calculateSpy).subtract(10, 4);
+        verify(calculateSpy, never()).add(anyInt(), anyInt());
     }
 
     @Test

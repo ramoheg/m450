@@ -1,4 +1,4 @@
-package com.example;
+package com.example.calculator;
 
 public class Calculator {
     private final Calculate calculate;
